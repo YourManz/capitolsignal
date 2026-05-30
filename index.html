@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CapitolSignal — Follow or Fade on Congressional Trades</title>
+<meta name="description" content="A daily email that turns U.S. Congressional stock disclosures into a contrarian follow-or-fade read. Built for self-directed investors who already track political trades." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,900&family=Spline+Sans+Mono:wght@400;500;600&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="brand" href="#top">
+    <span class="brand-mark" aria-hidden="true"></span>
+    Capitol<span class="brand-thin">Signal</span>
+  </a>
+  <nav class="nav-links">
+    <a href="#how">How it works</a>
+    <a href="#sample">Sample alert</a>
+    <a href="#pricing">Pricing</a>
+  </nav>
+  <a class="btn btn-ghost nav-cta" href="#pricing">Get early access</a>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <span class="eyebrow">Early access · Independent build</span>
+      <h1>
+        Congress filed the trade.<br />
+        We tell you whether to <em class="ink-follow">follow</em> or <em class="ink-fade">fade</em> it.
+      </h1>
+      <p class="lede">
+        Every weekday morning, CapitolSignal reads the latest U.S. Congressional stock disclosures,
+        runs each one through a contrarian overreaction model, and emails you a single, plain-English call —
+        not another raw data dump.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#pricing">Start for $29/mo →</a>
+        <a class="btn btn-text" href="#sample">See a real-format alert</a>
+      </div>
+      <ul class="hero-tags">
+        <li><span class="dot dot-follow"></span> Follow / Fade verdict</li>
+        <li><span class="dot dot-watch"></span> Overreaction score</li>
+        <li><span class="dot dot-mono"></span> 5-minute read, daily</li>
+      </ul>
+    </div>
+
+    <!-- floating ticker -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>NVDA <i class="up">▲</i></span><span>FADE</span>
+        <span>LMT <i class="up">▲</i></span><span>FOLLOW</span>
+        <span>XOM <i class="down">▼</i></span><span>FADE</span>
+        <span>PLTR <i class="up">▲</i></span><span>WATCH</span>
+        <span>JNJ <i class="down">▼</i></span><span>FOLLOW</span>
+        <span>TSLA <i class="up">▲</i></span><span>FADE</span>
+        <span>NVDA <i class="up">▲</i></span><span>FADE</span>
+        <span>LMT <i class="up">▲</i></span><span>FOLLOW</span>
+        <span>XOM <i class="down">▼</i></span><span>FADE</span>
+        <span>PLTR <i class="up">▲</i></span><span>WATCH</span>
+        <span>JNJ <i class="down">▼</i></span><span>FOLLOW</span>
+        <span>TSLA <i class="up">▲</i></span><span>FADE</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how" class="how">
+    <div class="section-head">
+      <span class="kicker">The method</span>
+      <h2>Three steps, before your coffee.</h2>
+    </div>
+    <ol class="steps">
+      <li class="step">
+        <span class="step-num">01</span>
+        <h3>We pull the disclosures</h3>
+        <p>Periodic Transaction Reports filed under the STOCK Act are messy and lagged. We collect the new ones every morning and normalize the noise.</p>
+      </li>
+      <li class="step">
+        <span class="step-num">02</span>
+        <h3>We score the overreaction</h3>
+        <p>Each trade is scored against how the underlying stock has already moved. When the crowd has over-chased a filing, our contrarian model flags it.</p>
+      </li>
+      <li class="step">
+        <span class="step-num">03</span>
+        <h3>You get one clear call</h3>
+        <p>A short email: the trade, the signal, and a <strong>Follow</strong> or <strong>Fade</strong> read with the reasoning in two sentences. No spreadsheets to babysit.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- SAMPLE ALERT -->
+  <section id="sample" class="sample">
+    <div class="section-head">
+      <span class="kicker">Illustrative format</span>
+      <h2>What lands in your inbox.</h2>
+      <p class="sub">A representative mockup of the daily email. Tickers and figures below are illustrative examples — not live signals or recommendations.</p>
+    </div>
+
+    <article class="alert-card" aria-label="Sample CapitolSignal email">
+      <div class="alert-chrome">
+        <span class="alert-from">CapitolSignal Daily</span>
+        <span class="alert-date">Tue · 7:02 AM ET</span>
+      </div>
+      <div class="alert-body">
+        <p class="alert-subject">Today's read: 1 Follow, 2 Fade, 1 Watch</p>
+
+        <div class="signal signal-fade">
+          <div class="signal-row">
+            <span class="sig-ticker">NVDA</span>
+            <span class="sig-verdict verdict-fade">FADE</span>
+            <span class="sig-score">Overreaction 8.4 / 10</span>
+          </div>
+          <p class="sig-trade">Disclosed: <strong>Purchase</strong> $250K–$500K · filed 31 days after trade date.</p>
+          <p class="sig-take">Stock already ran +14% since the trade window. The crowd front-ran this filing on headline alone — historically a poor entry. We'd fade the chase, not the name.</p>
+        </div>
+
+        <div class="signal signal-follow">
+          <div class="signal-row">
+            <span class="sig-ticker">LMT</span>
+            <span class="sig-verdict verdict-follow">FOLLOW</span>
+            <span class="sig-score">Overreaction 2.1 / 10</span>
+          </div>
+          <p class="sig-trade">Disclosed: <strong>Purchase</strong> $100K–$250K · filed 9 days after trade date.</p>
+          <p class="sig-take">Barely moved on the filing and the timing is unusually fast. Low crowd reaction means the disclosed conviction isn't yet priced in.</p>
+        </div>
+
+        <div class="signal signal-watch">
+          <div class="signal-row">
+            <span class="sig-ticker">PLTR</span>
+            <span class="sig-verdict verdict-watch">WATCH</span>
+            <span class="sig-score">Overreaction 5.0 / 10</span>
+          </div>
+          <p class="sig-trade">Disclosed: <strong>Sale</strong> $15K–$50K · small relative position.</p>
+          <p class="sig-take">Mixed signal — small size, neutral price action. Not actionable today; on the watchlist if it clusters with more filings.</p>
+        </div>
+
+        <p class="alert-foot">Full reasoning + filing links in the web archive. Reply to flag a ticker you want tracked.</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing" class="pricing">
+    <div class="hero-glow glow-2" aria-hidden="true"></div>
+    <div class="section-head">
+      <span class="kicker">Early access</span>
+      <h2>One plan. No tiers, no upsell.</h2>
+    </div>
+
+    <div class="price-card">
+      <div class="price-top">
+        <span class="plan-name">CapitolSignal Daily</span>
+        <div class="price-amount"><span class="dollar">$</span>29<span class="per">/month</span></div>
+        <p class="plan-line">Cancel anytime. Locks in the early-access rate.</p>
+      </div>
+      <ul class="price-feats">
+        <li>Daily follow-or-fade email, every market morning</li>
+        <li>Contrarian overreaction score on each disclosed trade</li>
+        <li>Two-sentence reasoning + links to the original filing</li>
+        <li>Reply to request specific tickers or members</li>
+        <li>Direct line to the builder — your feedback shapes it</li>
+      </ul>
+      <a class="btn btn-primary btn-block" id="cta" href="https://buy.stripe.com/test_5kQfZhdfkgre7bgd3lafS03">Get early access — $29/mo →</a>
+      <p class="price-fine">Founding subscribers get the rate held as features expand.</p>
+    </div>
+
+    <p class="builder-note">
+      Built and run by one independent developer — no fund, no affiliation with any data vendor.
+      You're getting in at the ground floor while the signal is being tuned in public.
+    </p>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      Capitol<span class="brand-thin">Signal</span>
+    </div>
+    <p class="disclaimer">
+      <strong>Not financial advice.</strong> CapitolSignal is an independent research and educational
+      newsletter. Signals are model-derived opinions about publicly disclosed Congressional trades and may be
+      wrong. Nothing here is a recommendation to buy or sell any security. Do your own research and consult a
+      licensed advisor before investing. Past disclosures do not predict future results.
+    </p>
+    <p class="copy">© 2026 CapitolSignal · Independent build · Early access</p>
+  </div>
+</footer>
+
+</body>
+</html>
